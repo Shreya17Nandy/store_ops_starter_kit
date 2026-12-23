@@ -1,6 +1,3 @@
-New-Item -ItemType Directory -Force -Path evals | Out-Null
-
-@'
 import json
 import sys
 import time
