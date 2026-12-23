@@ -1,0 +1,47 @@
+{
+  "run": {
+    "id": "run_374cd816d0",
+    "request": "Revenue is down about 20% recently even though traffic is roughly flat. Find out why and fix it.",
+    "status": "completed",
+    "stage": "no_writes_needed",
+    "report_json": "{\"summary\": \"{\\\"summary\\\": \\\"Deterministic stub completed SQL diagnostics and queued write proposals for review.\\\", \\\"mode\\\": \\\"mock-deterministic-v1\\\"}\", \"proposals_pending_review\": 0, \"blocked_by_policy\": [], \"executed\": [], \"failed\": []}",
+    "created_at": "2026-12-22T20:02:42.169333+00:00",
+    "updated_at": "2026-12-22T20:02:42.292128+00:00"
+  },
+  "proposals": [],
+  "events": [
+    {
+      "id": 12,
+      "run_id": "run_374cd816d0",
+      "seq": 1,
+      "event_type": "run_created",
+      "payload_json": "{\"request\": \"Revenue is down about 20% recently even though traffic is roughly flat. Find out why and fix it.\"}",
+      "latency_ms": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-22T20:02:42.184835+00:00"
+    },
+    {
+      "id": 13,
+      "run_id": "run_374cd816d0",
+      "seq": 2,
+      "event_type": "snapshot_fetched",
+      "payload_json": "{\"product_count\": 20, \"metric_rows\": 600, \"history_rows\": 4}",
+      "latency_ms": 28,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-22T20:02:42.234191+00:00"
+    },
+    {
+      "id": 14,
+      "run_id": "run_374cd816d0",
+      "seq": 3,
+      "event_type": "llm_call",
+      "payload_json": "{\"turn\": 1, \"text\": \"{\\\"summary\\\": \\\"Deterministic stub completed SQL diagnostics and queued write proposals for review.\\\", \\\"mode\\\": \\\"mock-deterministic-v1\\\"}\", \"tool_calls\": []}",
+      "latency_ms": 0,
+      "tokens_in": 90,
+      "tokens_out": 40,
+      "created_at": "2026-12-22T20:02:42.281901+00:00"
+    }
+  ]
+}

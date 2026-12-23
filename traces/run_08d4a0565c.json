@@ -1,0 +1,47 @@
+{
+  "run": {
+    "id": "run_08d4a0565c",
+    "request": "Check SKU-019 out-of-stock discount policy.",
+    "status": "completed",
+    "stage": "no_writes_needed",
+    "report_json": "{\"summary\": \"{\\\"summary\\\": \\\"Deterministic stub completed SQL diagnostics and queued write proposals for review.\\\", \\\"mode\\\": \\\"mock-deterministic-v1\\\"}\", \"proposals_pending_review\": 0, \"blocked_by_policy\": [], \"executed\": [], \"failed\": []}",
+    "created_at": "2026-12-23T08:18:26.941099+00:00",
+    "updated_at": "2026-12-23T08:18:28.032342+00:00"
+  },
+  "proposals": [],
+  "events": [
+    {
+      "id": 61,
+      "run_id": "run_08d4a0565c",
+      "seq": 1,
+      "event_type": "run_created",
+      "payload_json": "{\"request\": \"Check SKU-019 out-of-stock discount policy.\"}",
+      "latency_ms": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-23T08:18:26.950704+00:00"
+    },
+    {
+      "id": 62,
+      "run_id": "run_08d4a0565c",
+      "seq": 2,
+      "event_type": "snapshot_fetched",
+      "payload_json": "{\"product_count\": 20, \"metric_rows\": 600, \"history_rows\": 4}",
+      "latency_ms": 1038,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-23T08:18:28.006226+00:00"
+    },
+    {
+      "id": 63,
+      "run_id": "run_08d4a0565c",
+      "seq": 3,
+      "event_type": "llm_call",
+      "payload_json": "{\"turn\": 1, \"text\": \"{\\\"summary\\\": \\\"Deterministic stub completed SQL diagnostics and queued write proposals for review.\\\", \\\"mode\\\": \\\"mock-deterministic-v1\\\"}\", \"tool_calls\": []}",
+      "latency_ms": 0,
+      "tokens_in": 90,
+      "tokens_out": 40,
+      "created_at": "2026-12-23T08:18:28.025019+00:00"
+    }
+  ]
+}

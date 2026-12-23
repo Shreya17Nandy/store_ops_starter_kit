@@ -1,0 +1,102 @@
+{
+  "run": {
+    "id": "run_4327449e7f",
+    "request": "Revenue is down about 20% recently even though traffic is roughly flat. Find out why and fix it.",
+    "status": "completed",
+    "stage": "no_writes_needed",
+    "report_json": "{\"summary\": \"{\\\"summary\\\": \\\"Deterministic stub completed SQL diagnostics and queued write proposals for review.\\\", \\\"mode\\\": \\\"mock-deterministic-v1\\\"}\", \"proposals_pending_review\": 0, \"blocked_by_policy\": [{\"tool_name\": \"update_price\", \"args\": {\"product_id\": \"SKU-019\", \"price\": 10.0, \"reason\": \"test_oos_discount\"}, \"rule_id\": \"MAX_PRICE_JUMP\", \"reason\": \"Price change exceeds 30%\"}], \"executed\": [], \"failed\": []}",
+    "created_at": "2026-12-23T08:03:25.082006+00:00",
+    "updated_at": "2026-12-23T08:03:25.256042+00:00"
+  },
+  "proposals": [],
+  "events": [
+    {
+      "id": 45,
+      "run_id": "run_4327449e7f",
+      "seq": 1,
+      "event_type": "run_created",
+      "payload_json": "{\"request\": \"Revenue is down about 20% recently even though traffic is roughly flat. Find out why and fix it.\"}",
+      "latency_ms": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-23T08:03:25.098904+00:00"
+    },
+    {
+      "id": 46,
+      "run_id": "run_4327449e7f",
+      "seq": 2,
+      "event_type": "snapshot_fetched",
+      "payload_json": "{\"product_count\": 20, \"metric_rows\": 600, \"history_rows\": 4}",
+      "latency_ms": 38,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-23T08:03:25.155563+00:00"
+    },
+    {
+      "id": 47,
+      "run_id": "run_4327449e7f",
+      "seq": 3,
+      "event_type": "llm_call",
+      "payload_json": "{\"turn\": 1, \"text\": \"Running read-only SQL to inspect revenue and traffic trends.\", \"tool_calls\": [\"run_sql\"]}",
+      "latency_ms": 0,
+      "tokens_in": 120,
+      "tokens_out": 45,
+      "created_at": "2026-12-23T08:03:25.175174+00:00"
+    },
+    {
+      "id": 48,
+      "run_id": "run_4327449e7f",
+      "seq": 4,
+      "event_type": "policy",
+      "payload_json": "{\"decision\": \"allow\", \"rule_id\": \"READ_ALLOW\", \"reason\": \"Read-only tool\"}",
+      "latency_ms": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-23T08:03:25.190217+00:00"
+    },
+    {
+      "id": 49,
+      "run_id": "run_4327449e7f",
+      "seq": 5,
+      "event_type": "tool_call",
+      "payload_json": "{\"tool\": \"run_sql\", \"result\": {\"error\": \"no such column: page_views\"}}",
+      "latency_ms": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-23T08:03:25.198162+00:00"
+    },
+    {
+      "id": 50,
+      "run_id": "run_4327449e7f",
+      "seq": 6,
+      "event_type": "llm_call",
+      "payload_json": "{\"turn\": 2, \"text\": \"Drafting grounded write proposal(s) for policy and HITL review.\", \"tool_calls\": [\"propose_write_action\"]}",
+      "latency_ms": 0,
+      "tokens_in": 180,
+      "tokens_out": 85,
+      "created_at": "2026-12-23T08:03:25.216373+00:00"
+    },
+    {
+      "id": 51,
+      "run_id": "run_4327449e7f",
+      "seq": 7,
+      "event_type": "policy",
+      "payload_json": "{\"tool_name\": \"update_price\", \"product_id\": \"SKU-019\", \"decision\": \"block\", \"rule_id\": \"MAX_PRICE_JUMP\", \"reason\": \"Price change exceeds 30%\"}",
+      "latency_ms": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "created_at": "2026-12-23T08:03:25.224968+00:00"
+    },
+    {
+      "id": 52,
+      "run_id": "run_4327449e7f",
+      "seq": 8,
+      "event_type": "llm_call",
+      "payload_json": "{\"turn\": 3, \"text\": \"{\\\"summary\\\": \\\"Deterministic stub completed SQL diagnostics and queued write proposals for review.\\\", \\\"mode\\\": \\\"mock-deterministic-v1\\\"}\", \"tool_calls\": []}",
+      "latency_ms": 0,
+      "tokens_in": 90,
+      "tokens_out": 40,
+      "created_at": "2026-12-23T08:03:25.248489+00:00"
+    }
+  ]
+}
